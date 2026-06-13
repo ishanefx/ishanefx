@@ -1,0 +1,50 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: sans-serif;
+    margin: 0;
+}
+
+header {
+    background-color: #222;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    display: inline;
+    margin: 0 10px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+article {
+    border: 1px solid #c5a059;
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+}
+button {
+    background-color: goldenrod;
+    color: black;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+article img {
+    width: 60%;
+}
+article > div {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin-bottom: 15px;}
